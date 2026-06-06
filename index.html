@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Berry Cal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="titlebar">
+        <div class="titlebar-left">
+          <span class="app-title">Calending</span>
+        </div>
+        <div class="titlebar-center">
+          <button class="nav-btn" id="prevBtn">&#8249;</button>
+          <span class="month-label" id="monthLabel"></span>
+          <button class="nav-btn" id="nextBtn">&#8250;</button>
+        </div>
+        <div class="titlebar-right">
+          <button class="nav-btn" id="muteBtn" title="Toggle ambient">🔇</button>
+          <button class="nav-btn" id="closeBtn">&#x2715;</button>
+        </div>
+      </div>
+
+      <div class="calendar">
+        <div class="weekdays">
+          <span>Su</span><span>Mo</span><span>Tu</span>
+          <span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+        </div>
+        <div class="days" id="daysGrid"></div>
+      </div>
+
+      <div class="events-panel">
+        <div class="events-header">
+          <span id="selectedDateLabel">Select a day</span>
+          <button class="add-btn" id="addBtn" title="Add event">+</button>
+        </div>
+        <ul class="event-list" id="eventList"></ul>
+      </div>
+
+      <div class="modal-overlay hidden" id="modalOverlay">
+        <div class="modal">
+          <p class="modal-title">New event</p>
+          <input type="text" id="eventInput" placeholder="Event name..." maxlength="40" />
+          <div class="modal-actions">
+            <button id="cancelBtn">Cancel</button>
+            <button id="saveBtn" class="save">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="sounds.js"></script>
+    <script src="script.js"></script>
+    <script src="petals.js"></script>
+  </body>
+</html>

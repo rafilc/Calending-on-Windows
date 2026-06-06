@@ -1,0 +1,25 @@
+{
+  "name": "calending",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.calending.app",
+    "productName": "Calending",
+    "win": {
+      "target": "nsis",
+      "icon": "assets/berryto.ico"
+    },
+    "files": [
+      "**/*",
+      "assets/**/*"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^26.8.1"
+  }
+}
